@@ -1,0 +1,157 @@
+PPF:
+  PPR:
+    Tubes:
+      specs: ["PN10", "PN16", "PN20"]
+      diameters_mm: [20, 25, 32, 40, 50, 63, 75, 90, 110, 125, 160]
+    Fittings:
+      - Collecteur Incliné 4V
+      - Coude 90°
+      - Coude 45°
+      - Té égal
+      - Té réduit
+      - Manchon droit
+      - Manchon réduit
+      - Raccord mâle (BSP)
+      - Raccord femelle (BSP)
+      - Raccord union
+      - Raccord à sertir
+      - Bride
+      - Bouchon
+      - Vanne à boisseau sphérique
+      - Robinet d'arrêt
+      - Collier de fixation
+  PVC_Pression:
+    Tubes:
+      specs: ["PN10", "PN16"]
+      diameters_mm: [20, 25, 32, 40, 50, 63, 75, 90, 110, 125, 160, 200, 250, 315]
+    Fittings:
+      - Coude
+      - Té
+      - Manchon
+      - Union
+      - Réduction
+      - Bride
+      - Clapet anti-retour
+      - Vanne PVC
+      - Bouchon
+      - Collier de fixation
+  PVC_C:
+    Tubes:
+      specs: ["PN16 (typique)"]
+      diameters_mm: [20, 25, 32, 40, 50, 63, 75, 90, 110, 125, 160]
+    Fittings:
+      - Coude
+      - Té
+      - Manchon
+      - Union
+      - Vanne PVC-C
+  UH_PVC:
+    Tubes:
+      specs: ["Industriel"]
+      diameters_mm: [20, 25, 32, 40, 50, 63, 75, 90, 110, 125, 160, 200, 250, 315, 400]
+    Fittings:
+      - Coude
+      - Té
+      - Manchon
+      - Union
+      - Vanne UH-PVC
+  PEHD:
+    Tubes:
+      specs: ["SDR11", "SDR13.6", "SDR17"]
+      diameters_mm: [20, 25, 32, 40, 50, 63, 75, 90, 110, 125, 160, 200, 250, 315, 400]
+    Fittings:
+      - Raccord électrosoudable
+      - Raccord à compression
+      - Vanne PEHD
+  Laiton:
+    Fittings:
+      - Raccord à compression (multicouche/cuivre)
+      - Raccord fileté mâle BSP
+      - Raccord fileté femelle BSP
+      - Coude laiton
+      - Té laiton
+      - Croix laiton
+      - Manchon laiton
+      - Réduction laiton
+      - Union laiton
+      - Nipple / Mamelle laiton
+      - Bouchon laiton
+      - Capuchon laiton
+      - Vanne laiton (quart-de-tour)
+      - Clapet anti-retour laiton
+      - Purgeur d'air laiton
+  Inox:
+    Tubes:
+      standards: ["EN 10217-7 (soudé)", "ASTM A312 (sans soudure)"]
+      grades: [304, 304L, 316, 316L]
+      diameters_mm: [10, 12.7, 21.3, 26.9, 33.7, 42.4, 48.3, 60.3, 73.0, 88.9, 114.3, 141.3, 168.3, 219.1]
+      schedules: ["SCH10", "SCH40"]
+    Fittings_Butt_Weld (ANSI B16.9):
+      - Coude 90°
+      - Coude 45°
+      - Té égal
+      - Té réduit
+      - Réducteur concentrique
+      - Réducteur excentrique
+      - Manchon bout à bout
+      - Bouchon
+    Fittings_Threaded (BSP/NPT):
+      - Coude 90° F/F
+      - Coude 90° M/F
+      - Té F/F/F
+      - Manchon F/F
+      - Nipple mâle
+      - Bouchon mâle
+      - Raccord union inox
+    Flanges:
+      types: ["PN10", "PN16", "PN25", "ANSI 150#"]
+      sizes_DN: [15, 20, 25, 32, 40, 50, 65, 80, 100, 125, 150, 200]
+    Valves:
+      - Vanne à boisseau sphérique inox
+      - Vanne papillon
+      - Clapet anti-retour swing
+      - Clapet anti-retour wafer
+      - Soupape de sûreté
+  Accessoires_Outillage:
+    - Colliers de serrage (16–160 mm)
+    - Ruban PTFE
+    - Joints plats / toriques
+    - Pâte d'étanchéité
+    - Coupe-tubes
+    - Appareils de soudure PPR/PEHD
+    - Outillage de pose
+    - Systèmes de gouttières PVC
+  Pompes_Surpresseurs:
+    - Pompe de surface (DN25–DN100)
+    - Pompe submersible (DN25–DN100)
+    - Surpresseur (DN25–DN100)
+  Chauffe_Eau_Ballons:
+    - Chauffe-eau électrique (50L, 80L, 100L, 150L, 200L)
+    - Ballon d'eau chaude (50L, 80L, 100L, 150L, 200L)
+  Traitement_Eau:
+    - Filtres à eau (1/2"–2")
+    - Adoucisseurs (10L, 20L, 30L, 50L)
+    - Systèmes anti-calcaire (magnétiques, électroniques)
+    - UV stérilisateur
+    - Osmose inverse (RO) systèmes
+  Sanitaire:
+    Robinetterie:
+      - Mitigeur lavabo
+      - Mitigeur évier
+      - Mitigeur douche
+      - Mélangeur traditionnel
+      - Robinet temporisé
+    Lavabos:
+      - Suspendu
+      - Sur colonne
+      - À encastrer
+    WC:
+      - À poser
+      - Suspendu
+      - Broyeur WC
+    Accessoires:
+      - Porte-serviettes
+      - Distributeur de savon
+      - Flexible douche
+      - Pommeau de douche
+      - Miroir
